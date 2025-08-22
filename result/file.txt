@@ -1,0 +1,149 @@
+2025-08-22_14-16
+Full business process testing
+Passed go to page INVENTORY
+Passed name product 1
+Passed name product 2
+Passed price product 1
+Passed price product 2
+Passed url cart
+Passed name product 1 in cart
+Passed price product 1 in cart
+Passed name product 2 in cart
+Passed price product 2 in cart
+Passed url checkout step 1
+Passed checkout step 1
+Passed name product_1 on step 2
+Passed price product_1 on step 2
+Passed name product_2 on step 2
+Passed price product_2 on step 2
+2025-08-22_14-17
+Full business process testing
+Passed go to page INVENTORY
+Passed name product 1
+Passed name product 2
+Passed price product 1
+Passed price product 2
+Passed url cart
+Passed name product 1 in cart
+Passed price product 1 in cart
+Passed name product 2 in cart
+Passed price product 2 in cart
+Passed url checkout step 1
+Passed checkout step 1
+Passed name product_1 on step 2
+Passed price product_1 on step 2
+Passed name product_2 on step 2
+Passed price product_2 on step 2
+Passed check subtotal item step 2
+Passed check url checkout complete
+Passed text in h2 after checkout complete
+**********************
+Finished smoke test
+
+2025-08-22_15-00
+Full business process testing
+Error: Wrong redirect after login
+Actual: https://www.saucedemo.com/inventory.html
+Expected: https://www.saucedemo.com/inventory.html1
+Passed name product 1
+Actual: Sauce Labs Bike Light
+Expected: Sauce Labs Bike Light1
+Passed price product 1
+Passed price product 2
+Passed url cart
+Passed name product 1 in cart
+Passed price product 1 in cart
+Error: wrong name for product 2 in cart
+Actual: Sauce Labs Bike Light
+Expected: Sauce Labs Bike Light1
+Passed price product 2 in cart
+Error: wrong url checkout step 1
+Actual: https://www.saucedemo.com/checkout-step-one.html
+Expected: https://www.saucedemo.com/checkout-step-one.html1
+Passed checkout step 1
+Passed name product_1 on step 2
+Passed price product_1 on step 2
+Error: wrong price product_2 on step 2
+Actual: Sauce Labs Bike Light
+Expected: Sauce Labs Bike Light1
+Passed price product_2 on step 2
+Passed check subtotal item step 2
+Error: wrong checkout complete url
+Actual: https://www.saucedemo.com/checkout-complete.html
+Expected: https://www.saucedemo.com/checkout-complete.html2
+Passed text in h2 after checkout complete
+**********************
+Test failed with 6 error
+
+2025-08-22_15-05
+Full business process testing
+Passed go to page INVENTORY
+Passed name product 1
+Passed name product 2
+Passed price product 1
+Passed price product 2
+Passed url cart
+Passed name product 1 in cart
+Passed price product 1 in cart
+Passed name product 2 in cart
+Passed price product 2 in cart
+Passed url checkout step 1
+Passed checkout step 1
+Passed name product_1 on step 2
+Passed price product_1 on step 2
+Passed name product_2 on step 2
+Passed price product_2 on step 2
+Passed check subtotal item step 2
+Passed check url checkout complete
+Passed text in h2 after checkout complete
+**********************
+Finished smoke test
+
+2025-08-22_15-15
+Full business process testing
+Passed go to page INVENTORY
+Passed name product 1
+Passed name product 2
+Passed price product 1
+Passed price product 2
+Passed url cart
+Passed name product 1 in cart
+Passed price product 1 in cart
+Passed name product 2 in cart
+Passed price product 2 in cart
+Passed url checkout step 1
+Passed checkout step 1
+Passed name product_1 on step 2
+Passed price product_1 on step 2
+Passed name product_2 on step 2
+Passed price product_2 on step 2
+Passed check subtotal item step 2
+Passed check url checkout complete
+Passed text in h2 after checkout complete
+**********************
+Finished smoke test
+
+2025-08-22_22-28
+Full business process testing
+Passed go to page INVENTORY
+Passed name product 1
+Passed name product 2
+Passed price product 1
+Passed price product 2
+Passed url cart
+Passed name product 1 in cart
+Passed price product 1 in cart
+Passed name product 2 in cart
+Passed price product 2 in cart
+Passed url checkout step 1
+Passed checkout step 1
+Passed name product_1 on step 2
+Passed price product_1 on step 2
+Passed name product_2 on step 2
+Passed price product_2 on step 2
+Passed check subtotal item step 2
+Passed check url checkout complete
+Passed text in h2 after checkout complete
+**********************
+Finished smoke test
+
