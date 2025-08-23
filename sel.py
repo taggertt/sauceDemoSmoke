@@ -131,16 +131,3 @@ def text_after_checkout_complete(dr):
     checkout_complete_h2 = dr.find_element(By.XPATH, '//h2[@class="complete-header"]')
     text_h2 = checkout_complete_h2.text
     return text_h2
-
-
-"""Запись и чтение из файла"""
-def add_info_file(text):
-    with open('result/file.txt', 'a') as add_info:
-        add_info.write(text + '\n')
-
-
-def read_info_file(count):
-    with open('result/file.txt', 'r') as read_info:
-        export = read_info.readlines()
-        for i in range(len(export) - count, len(export)):
-            print(export[i].strip())
