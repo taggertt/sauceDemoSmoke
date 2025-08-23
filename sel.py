@@ -17,31 +17,46 @@ def password_type(text_pass, dr):
     password.send_keys(text_pass)
 
 
-def define_text_error(dr):
-    text_error = dr.find_element(By.XPATH, '//h3[@data-test="error"]')
-    return text_error
-
-
 def click_login(dr):
     login_button = dr.find_element(By.XPATH, '//input[@id="login-button"]')
     login_button.click()
 
 
-def select_sort_button(dr):
-    sort_button = dr.find_element(By.XPATH, '//select[@class="product_sort_container"]')
-    return sort_button
+def first_item_name_in_search(dr):
+    name_in_search = dr.find_element(By.XPATH, '//a[@id="item_4_title_link"]/div')
+    return name_in_search.text
 
+
+def define_price(text):
+    check = text.text
+    result = []
+    for x in check:
+        if x in '0123456789.':
+            result.append(x)
+    result = ''.join(result)
+    return result
 
 def first_item_price_in_search(dr):
-    price_field = dr.find_element(By.XPATH, '//*[@id="inventory_container"]/div/div[1]/div[2]/div[2]/div')
-    return price_field
+    text_in_search = dr.find_element(By.XPATH, '(//div[@class="inventory_item_price"])[1]')
+    price_in_search = define_price(text_in_search)
+    return price_in_search
+
+
+def second_item_name_in_search(dr):
+    name_in_search = dr.find_element(By.XPATH, '//a[@id="item_0_title_link"]/div')
+    return name_in_search.text
+
+
+def second_item_price_in_search(dr):
+    text_in_search = dr.find_element(By.XPATH, '(//div[@class="inventory_item_price"])[2]')
+    price_in_search = define_price(text_in_search)
+    return price_in_search
 
 
 def auth(login, ps, dr):
     user_type(login, dr)
     password_type(ps, dr)
     click_login(dr)
-
 
 
 def text_product_1(dr):
@@ -56,18 +71,15 @@ def text_product_2(dr):
     return name_product_2
 
 
-
 def price_product_1(dr):
-    price_1 = dr.find_element(By.XPATH, '(//div[@class="inventory_item_price"])[1]')
-    value_price_1 = price_1.text
-    return value_price_1
-
+    price = dr.find_element(By.XPATH, '(//div[@class="inventory_item_price"])[1]')
+    price_1 = define_price(price)
+    return price_1
 
 def price_product_2(dr):
-    price_2 = dr.find_element(By.XPATH, '(//div[@class="inventory_item_price"])[2]')
-    value_price_2 = price_2.text
-    return value_price_2
-
+    price = dr.find_element(By.XPATH, '(//div[@class="inventory_item_price"])[2]')
+    price_2 = define_price(price)
+    return price_2
 
 def add_to_cart_pr_1(dr):
     add_pr_1_button = dr.find_element(By.XPATH, '//button[@id="add-to-cart-sauce-labs-backpack"]')
@@ -90,8 +102,9 @@ def first_item_name(dr):
 
 
 def first_item_price(dr):
-    price_item_1 = dr.find_element(By.XPATH, '(//div[@class="inventory_item_price"])[1]')
-    return price_item_1.text
+    price = dr.find_element(By.XPATH, '(//div[@class="inventory_item_price"])[1]')
+    price_item_1 = define_price(price)
+    return price_item_1
 
 
 def second_item_name(dr):
@@ -100,9 +113,9 @@ def second_item_name(dr):
 
 
 def second_item_price(dr):
-    price_item_2 = dr.find_element(By.XPATH, '(//div[@class="inventory_item_price"])[2]')
-    return price_item_2.text
-
+    price = dr.find_element(By.XPATH, '(//div[@class="inventory_item_price"])[2]')
+    price_item_2 = define_price(price)
+    return price_item_2
 
 def click_checkout(dr):
     checkout_button = dr.find_element(By.XPATH, '//button[@id="checkout"]')
