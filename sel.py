@@ -59,28 +59,6 @@ def auth(login, ps, dr):
     click_login(dr)
 
 
-def text_product_1(dr):
-    product_1 = dr.find_element(By.XPATH, '//a[@id="item_4_title_link"]')
-    name_product_1 = product_1.text
-    return name_product_1
-
-
-def text_product_2(dr):
-    product_2 = dr.find_element(By.XPATH, '//a[@id="item_0_title_link"]')
-    name_product_2 = product_2.text
-    return name_product_2
-
-
-def price_product_1(dr):
-    price = dr.find_element(By.XPATH, '(//div[@class="inventory_item_price"])[1]')
-    price_1 = define_price(price)
-    return price_1
-
-def price_product_2(dr):
-    price = dr.find_element(By.XPATH, '(//div[@class="inventory_item_price"])[2]')
-    price_2 = define_price(price)
-    return price_2
-
 def add_to_cart_pr_1(dr):
     add_pr_1_button = dr.find_element(By.XPATH, '//button[@id="add-to-cart-sauce-labs-backpack"]')
     add_pr_1_button.click()
